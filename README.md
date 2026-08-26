@@ -1,4 +1,4 @@
-# undergraduate_research_2024
+# undergraduate-research-2024
 # Campus Dining and Student Academic Performance
 
 ## Overview
