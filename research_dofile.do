@@ -6,7 +6,7 @@
 
 
 * Import the source data excel file
-import excel "/Users/a91733/Downloads/SD/eco483_sourcedata.xlsx", firstrow clear 
+import excel "sourcedata.xlsx", firstrow clear 
 
 * Install necessary packages to export tables
 ssc install asdoc 
