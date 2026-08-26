@@ -110,7 +110,7 @@ The findings should therefore be interpreted as evidence of **statistical associ
 
 ## Tools & Techniques
 
-* **Stata**
+* **STATA**
 * Survey research and questionnaire design
 * Primary data collection
 * Data cleaning and transformation
